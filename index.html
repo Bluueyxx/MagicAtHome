@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.8">
+        <meta name="description" content="Lego Trooopers is a game where you build and battle with your own Lego army">
+        <title>Magic At Home</title>
+        <link rel="stylesheet" href="css/global.css">
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Magic At Home</h1>
+            <input id="hamburger_checkbox" type="checkbox">
+            <label for="hamburger_checkbox" id="hamburger_icon">
+                <img src="images/hamburger-menu.jpg" alt="Menu" width="24" height="18">
+                <span class="srt-only"> Toggle Navigation</span>
+            </label>
+
+            <nav>
+                <a class="active_nav" href="index.html">Home</a>
+                <a href="photo.html">Photos</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <aside>
+                <a href="https://magic.wizards.com/en">Official Magic The Gathering</a>
+                <a href="https://en.wikipedia.org/wiki/Magic:_The_Gathering">Magic The Gathering Wiki</a>
+                <a href="https://edhrec.com/">Deck Builder</a>
+                <a href="https://www.cardkingdom.com/">Where To Buy/Sell Cards</a>
+            </aside>
+
+            <section class="hero">
+                <h2>Featured Images</h2>
+                <picture>
+                    <source media="(min-width: 1200px)" srcset="images/hero_image_1920.jpg">
+                    <source media="(min-width: 600px)" srcset="images/hero_image_960.jpg">
+                    <img src="images/hero_image_480.jpg" alt="Magic At Home">
+                </picture>
+            </section>
+        </main>
+        <p>Welcome to the Magic At Home Site</p>
+        <p>Here you will find a collection of photos featuring Magic The Gathering photography.</p>
+        
+        <footer>
+            <p>&copy; Wizards Of The Coast</p>
+        </footer>
+    </body>
+</html>
